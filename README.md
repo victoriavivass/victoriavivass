@@ -6,36 +6,6 @@
 
 </div>
 
-## 🌷 About Me
-
-I'm a Data Scientist currently focusing on my studies, with previous experience at the **ESMA**, **OECD**, **CREST/CNRS**, and **IPP-CSIC**.
-
-My work focuses on applying machine learning, NLP and econometric methods to public policy, regulatory and research datasets. 💫
-
-- 🎓 Master's in Data and Economics for Public Policy, **École Polytechnique**
-- 📍 Paris, France
-- 🔬 Interests: NLP, Applied AI, Econometrics, Innovation Policy
-
-## 💗 Tech Stack
-
-**💻 Programming & Data**
-
-![Python](https://img.shields.io/badge/Python-E75480?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-D63384?style=for-the-badge&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-C71585?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**⚙️ Data Engineering**
-
-![Databricks](https://img.shields.io/badge/Databricks-F06292?style=for-the-badge&logo=databricks&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-EC407A?style=for-the-badge&logo=apachespark&logoColor=white) ![APIs](https://img.shields.io/badge/APIs-D81B60?style=for-the-badge&logo=fastapi&logoColor=white) ![Web Scraping](https://img.shields.io/badge/Web%20Scraping-AD1457?style=for-the-badge&logo=scrapy&logoColor=white)
-
-**📊 Analytics & Tools**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-BA68C8?style=for-the-badge&logoColor=white) ![Stata](https://img.shields.io/badge/Stata-AB47BC?style=for-the-badge&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-9C27B0?style=for-the-badge&logo=latex&logoColor=white) ![Git](https://img.shields.io/badge/Git-8E24AA?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-7B1FA2?style=for-the-badge&logo=github&logoColor=white)
-
-## 🌍 Languages
-
-![Spanish](https://img.shields.io/badge/Spanish-Native-FF8FAB?style=for-the-badge) ![English](https://img.shields.io/badge/English-C2-F06292?style=for-the-badge) ![French](https://img.shields.io/badge/French-C1-BA68C8?style=for-the-badge)
-
-<div align="center">
-
 ## 💌 Let's connect
 
 📧 [victoria.vivas.gutierrez@gmail.com](mailto:victoria.vivas.gutierrez@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mar%C3%ADa-victoria-vivas-guti%C3%A9rrez-a5aa95252/)
