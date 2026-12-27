@@ -6,11 +6,11 @@
 
 </div>
 
-## 💌 Let's connect
+## Let's connect
 
 📧 [victoria.vivas.gutierrez@gmail.com](mailto:victoria.vivas.gutierrez@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mar%C3%ADa-victoria-vivas-guti%C3%A9rrez-a5aa95252/)
 
-Thanks for visiting my profile — I hope you find something here meaningful! 🌸
+Thanks for visiting my profile — I hope you find something here meaningful!
 
 *Below, a little Pac-Man eating my contributions (I should probably make more to keep him busy!)*
 
