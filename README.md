@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎀 Hi, I'm María Victoria Vivas 🎀
+# Hi, I'm María Victoria Vivas
 
 <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="170" alt="Cat typing on a laptop" />
 
